@@ -215,7 +215,7 @@
             "deepmerge": "1.3.2"
         },
         "@tootallnate/once": "^2.0.1",
-        "minimatch": "11.0.1"
+        "minimatch": "11.0.7"
     },
     "husky": {
         "hooks": {
