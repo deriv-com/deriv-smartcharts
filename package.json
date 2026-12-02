@@ -224,7 +224,8 @@
             "websocket-driver": "0.8.1"
         },
         "@deriv-com/translations": {
-            "glob": "14.0.6"
+            "glob": "14.0.6",
+            "minimatch": "11.0.8"
         },
         "tinyglobby": {
             "picomatch": "4.0.4"
