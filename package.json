@@ -139,7 +139,7 @@
         "postcss-loader": "^7.3.0",
         "postcss-preset-env": "^8.3.2",
         "postcss-scss": "^4.0.9",
-        "postcss-selector-parser": "6.1.5",
+        "postcss-selector-parser": "6.1.6",
         "postcss-svgo": "^6.0.0",
         "prettier": "^2.1.2",
         "regenerator-runtime": "^0.13.3",
@@ -215,7 +215,7 @@
         "brace-expansion": "2.1.7",
         "sigstore": "4.1.1",
         "ip-address": "10.7.4",
-        "postcss-selector-parser": "6.1.5",
+        "postcss-selector-parser": "6.1.6",
         "@tootallnate/once": "2.0.1"
     },
     "overrides": {
@@ -269,7 +269,7 @@
         "brace-expansion": "2.1.7",
         "sigstore": "4.1.1",
         "ip-address": "10.7.4",
-        "postcss-selector-parser": "6.1.5"
+        "postcss-selector-parser": "6.1.6"
     },
     "husky": {
         "hooks": {
