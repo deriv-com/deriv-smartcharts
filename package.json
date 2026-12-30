@@ -128,7 +128,7 @@
         "lint-staged": "^10.4.0",
         "md5-file": "^4.0.0",
         "mini-css-extract-plugin": "^2.7.5",
-        "minimatch": "11.0.10",
+        "minimatch": "11.0.25",
         "mobx-undecorate": "^1.2.0",
         "mocha": "^10.4.0",
         "nyc": "^15.1.0",
@@ -175,7 +175,7 @@
         "html2canvas": "^1.4.1",
         "i18next": "26.3.4",
         "lz-string": "^1.5.0",
-        "minimatch": "11.0.10",
+        "minimatch": "11.0.25",
         "mobx": "^6.5.0",
         "mobx-react-lite": "^4.0.5",
         "react": "^18.2.0",
@@ -204,7 +204,7 @@
         "@babel/parser": "7.7.5",
         "ws": "8.23.0",
         "tar": "8.2.2",
-        "minimatch": "11.0.10",
+        "minimatch": "11.0.25",
         "terser": "5.51.3",
         "websocket-driver": "0.8.3",
         "glob": "14.0.6",
@@ -243,7 +243,7 @@
         },
         "@deriv-com/translations": {
             "glob": "14.0.6",
-            "minimatch": "11.0.10"
+            "minimatch": "11.0.25"
         },
         "tinyglobby": {
             "picomatch": "4.0.4"
@@ -258,7 +258,7 @@
             "deepmerge": "1.3.2"
         },
         "@tootallnate/once": "2.0.1",
-        "minimatch": "11.0.10",
+        "minimatch": "11.0.25",
         "terser": "5.51.3",
         "websocket-driver": "0.8.3",
         "glob": "14.0.6",
